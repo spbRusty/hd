@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spbrusty.github.io/hd/sitemap.xml
