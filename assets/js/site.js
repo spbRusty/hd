@@ -1,5 +1,5 @@
 /* ============================================================
-   Дизайн Человека · архив realfaq.org
+   Дизайн Человека
    Навигация, тема, каталог, поиск, лайтбокс
    ============================================================ */
 
@@ -112,7 +112,7 @@
     searchResults.innerHTML =
       '<div class="search-hint">' +
       '<p class="search-hint__title">Полнотекстовый поиск</p>' +
-      "<p>Введите слово или фразу. Поиск идёт по всем сообщениям архива, " +
+      "<p>Введите слово или фразу. Поиск идёт по всем сообщениям, " +
       "включая цитаты, списки и подписи к изображениям.</p>" +
       '<p class="search-hint__keys"><kbd>' +
       (isMac() ? "⌘" : "Ctrl") +
@@ -180,7 +180,7 @@
     var html = "";
     items.forEach(function (item) {
       var meta = item.meta || {};
-      var title = firstValue(meta.title) || "Тема архива";
+      var title = firstValue(meta.title) || "Материал";
       var category = firstValue(meta.category);
       var url = item.url || "#";
       var excerpt = item.excerpt || "";

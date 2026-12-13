@@ -1,6 +1,6 @@
 /* ============================================================
-   Дизайн Человека · архив realfaq.org
-   Terracotta + Slate — редакционная архивная система
+   Дизайн Человека
+   Terracotta + Slate — редакционная система
    ============================================================ */
 
 :root {
@@ -23,7 +23,7 @@
   --button-ink: #f6f0e6;
   --glow: rgba(180, 80, 42, 0.07);
   --shadow: 0 24px 60px rgba(64, 45, 30, 0.1);
-  --serif: "Literata", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --serif: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
   --sans: "Golos Text", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --max: 1180px;
@@ -260,15 +260,6 @@ kbd {
   letter-spacing: -0.01em;
 }
 
-.brand__sub {
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-}
-
 .nav {
   display: flex;
   align-items: center;
@@ -455,10 +446,10 @@ body.nav-open .nav-toggle__lines::after {
 
 .section-title {
   font-family: var(--serif);
-  font-size: clamp(30px, 4vw, 46px);
+  font-size: clamp(26px, 3vw, 38px);
   font-weight: 500;
-  line-height: 1.06;
-  letter-spacing: -0.025em;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
 }
 
 .section-note {
@@ -547,7 +538,7 @@ html[data-theme="dark"] .button--primary:hover {
 
 .hero {
   position: relative;
-  padding: clamp(56px, 8vw, 104px) 0 clamp(48px, 6vw, 76px);
+  padding: clamp(44px, 6vw, 76px) 0 clamp(40px, 5vw, 64px);
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -563,26 +554,15 @@ html[data-theme="dark"] .button--primary:hover {
   min-width: 0;
 }
 
-.hero__title {
-  margin-top: 26px;
-  font-family: var(--serif);
-  font-size: clamp(56px, 8.6vw, 118px);
-  font-weight: 500;
-  line-height: 0.9;
-  letter-spacing: -0.045em;
-}
-
-.hero__title em {
-  color: var(--accent);
-  font-weight: 400;
+.hero__copy .eyebrow {
+  margin-bottom: 18px;
 }
 
 .hero__lede {
-  max-width: 54ch;
-  margin-top: 28px;
+  max-width: 48ch;
   color: var(--ink-2);
-  font-size: 17px;
-  line-height: 1.6;
+  font-size: clamp(18px, 1.7vw, 21px);
+  line-height: 1.65;
 }
 
 .hero__actions {
@@ -628,7 +608,7 @@ html[data-theme="dark"] .button--primary:hover {
 .hero__art {
   position: relative;
   margin: 0;
-  padding: 30px 30px 16px;
+  padding: 30px;
   background: var(--paper-2);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
@@ -667,19 +647,6 @@ html[data-theme="dark"] .button--primary:hover {
   background-size: 28px 28px;
   mask-image: radial-gradient(closest-side, #000 10%, transparent 100%);
   -webkit-mask-image: radial-gradient(closest-side, #000 10%, transparent 100%);
-}
-
-.hero__art figcaption {
-  position: relative;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  text-align: center;
 }
 
 .bodygraph {
@@ -871,10 +838,10 @@ html[data-theme="dark"] .button--primary:hover {
 .cat-card__title {
   margin-top: 8px;
   font-family: var(--serif);
-  font-size: clamp(22px, 2.1vw, 27px);
+  font-size: clamp(20px, 1.8vw, 24px);
   font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
 }
 
 .cat-card__blurb {
@@ -955,10 +922,10 @@ html[data-theme="dark"] .button--primary:hover {
 .thread-row__title {
   margin-top: 7px;
   font-family: var(--serif);
-  font-size: clamp(20px, 2.1vw, 25px);
+  font-size: clamp(18px, 1.7vw, 21px);
   font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.018em;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
 }
 
 .thread-row__title a {
@@ -1062,10 +1029,10 @@ html[data-theme="dark"] .button--primary:hover {
 .cta-band h2 {
   margin-top: 14px;
   font-family: var(--serif);
-  font-size: clamp(30px, 3.6vw, 44px);
+  font-size: clamp(26px, 3.2vw, 38px);
   font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
 }
 
 .cta-band p {
@@ -1102,10 +1069,10 @@ html[data-theme="dark"] .button--primary:hover {
 .page-head h1 {
   margin-top: 24px;
   font-family: var(--serif);
-  font-size: clamp(44px, 7vw, 86px);
+  font-size: clamp(34px, 4.6vw, 54px);
   font-weight: 500;
-  line-height: 0.94;
-  letter-spacing: -0.04em;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
 }
 
 .page-head__lede {
@@ -1200,9 +1167,9 @@ html[data-theme="dark"] .button--primary:hover {
 
 .catalog-group__head h2 {
   font-family: var(--serif);
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: clamp(21px, 2.4vw, 27px);
   font-weight: 500;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .catalog-group__head span {
@@ -1398,7 +1365,7 @@ html[data-theme="dark"] .button--primary:hover {
 
 .empty-state__title {
   font-family: var(--serif);
-  font-size: 28px;
+  font-size: 24px;
   margin-bottom: 8px;
 }
 
@@ -1437,12 +1404,12 @@ html[data-theme="dark"] .button--primary:hover {
 }
 
 .thread-head__title {
-  max-width: 20ch;
+  max-width: 22ch;
   font-family: var(--serif);
-  font-size: clamp(36px, 5.2vw, 64px);
+  font-size: clamp(28px, 3.8vw, 44px);
   font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
@@ -1612,7 +1579,7 @@ html[data-theme="dark"] .avatar {
 .post__body {
   min-width: 0;
   font-family: var(--serif);
-  font-size: 18.5px;
+  font-size: 17.5px;
   line-height: 1.72;
   overflow-wrap: break-word;
 }
@@ -1898,9 +1865,9 @@ html[data-theme="dark"] .avatar {
 .unavailable h2 {
   margin-top: 12px;
   font-family: var(--serif);
-  font-size: clamp(26px, 3.4vw, 38px);
+  font-size: clamp(22px, 2.8vw, 30px);
   font-weight: 500;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 .unavailable p {
@@ -1943,8 +1910,8 @@ html[data-theme="dark"] .avatar {
 
 .sibling span {
   font-family: var(--serif);
-  font-size: 19px;
-  line-height: 1.2;
+  font-size: 17px;
+  line-height: 1.25;
 }
 
 .sibling small {
@@ -1962,16 +1929,16 @@ html[data-theme="dark"] .avatar {
 /* ------------------------------------------------------------ prose */
 
 .prose {
-  padding: clamp(40px, 6vw, 64px) 0;
+  padding: 0;
 }
 
 .prose h2 {
   margin: 48px 0 14px;
   font-family: var(--serif);
-  font-size: clamp(26px, 3.4vw, 34px);
+  font-size: clamp(22px, 2.6vw, 28px);
   font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
 }
 
 .prose h2:first-child {
@@ -2131,7 +2098,7 @@ html[data-theme="dark"] .avatar {
   background: transparent;
   color: var(--ink);
   font-family: var(--serif);
-  font-size: clamp(18px, 3vw, 24px);
+  font-size: clamp(17px, 2.4vw, 21px);
   outline: none;
 }
 
@@ -2157,7 +2124,7 @@ html[data-theme="dark"] .avatar {
   margin-bottom: 8px;
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 22px;
+  font-size: 20px;
 }
 
 .search-hint p + p {
@@ -2182,6 +2149,7 @@ html[data-theme="dark"] .avatar {
 }
 
 .search-result__cat {
+  display: block;
   color: var(--accent);
   font-size: 9px;
   font-weight: 600;
@@ -2190,15 +2158,17 @@ html[data-theme="dark"] .avatar {
 }
 
 .search-result__title {
+  display: block;
   margin-top: 5px;
   font-family: var(--serif);
-  font-size: clamp(19px, 2.6vw, 24px);
+  font-size: clamp(17px, 2vw, 20px);
   font-weight: 500;
-  line-height: 1.18;
-  letter-spacing: -0.015em;
+  line-height: 1.22;
+  letter-spacing: -0.012em;
 }
 
 .search-result__excerpt {
+  display: block;
   margin-top: 7px;
   color: var(--muted);
   font-size: 13px;
@@ -2212,6 +2182,7 @@ html[data-theme="dark"] .avatar {
 }
 
 .search-result__meta {
+  display: block;
   margin-top: 7px;
   color: var(--muted);
   font-size: 10px;
@@ -2452,14 +2423,6 @@ body.lightbox-open {
     font-size: 15px;
   }
 
-  .brand__sub {
-    font-size: 8px;
-  }
-
-  .hero__title {
-    font-size: clamp(48px, 15vw, 72px);
-  }
-
   .hero__lede {
     font-size: 16px;
   }
@@ -2641,10 +2604,6 @@ body.lightbox-open {
 }
 
 @media (max-width: 460px) {
-  .brand__sub {
-    display: none;
-  }
-
   .hero__actions .button,
   .page-head .hero__actions .button {
     flex: 1 1 auto;
